@@ -1,3 +1,6 @@
+_Comincio pubblicando un primo contributo alla discussione che ho ricevuto via mail. Segue poi in altra pagina la risposta..._
+
+
 ### Note e idee sulla cooperativa di mutuo soccorso e lavoro di lavoratori autonomi
 
 ## Note sulle finalità
