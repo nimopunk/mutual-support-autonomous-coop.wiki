@@ -1,0 +1,1 @@
+Il sito del Circolo che ospita la Cooperativa
